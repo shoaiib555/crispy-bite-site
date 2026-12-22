@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About us</title>
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!----------- Header -------------->
+    <header class="header">
+      <nav class="navbar flex between wrapper">
+        <a href="/index.html" class="logo">Crispy Bite</a>
+        <!-- Dekstop-menu -->
+        <ul class="navlist flex gap3">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="/menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+
+        <div class="dekstop-action flex gap1">
+          <a href="call-us.html" class="call-btn btn">
+            Order Now
+            <i class="fa-solid fa-phone"></i>
+          </a>
+          <a href="#" class="hambg">
+            <i class="fa-solid fa-bars"></i>
+          </a>
+        </div>
+        <!-- Mobile-menu -->
+        <ul class="mobile-menu hidden">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+
+          <li>
+            <a href="call-us.html" class="mobile-call-btn btn">
+              Order Now
+              <i class="fa-solid fa-phone"></i>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <!-----------About Banner -------------->
+      <section class="banner">
+        <div class="wrapper banner-content">
+          <h5>Who We Are</h5>
+          <h2>About Us</h2>
+          <p>Home / About Us</p>
+        </div>
+      </section>
+      <!-- About sec content -->
+      <section class="about-sec">
+        <div class="about-content wrapper flex gap3 between">
+          <div class="about-img">
+            <img src="images/about-img.jpg" alt="About image" />
+          </div>
+
+          <div class="about-content">
+            <h5>Our Story</h5>
+            <h2>
+              Fresh Food Delivered <br />
+              With <span class="highlight">Love & Speed</span>
+            </h2>
+            <p>
+              At Foodie, we believe great food brings people together. Started
+              with a passion for serving hot, fresh, and delicious fast food, we
+              prepare every meal using high-quality ingredients and hygienic
+              standards.
+            </p>
+            <p>
+              Whether you are craving juicy burgers, crispy fries, or cheesy
+              pizza, our team ensures your favorite meal reaches your doorstep
+              right on time.
+            </p>
+
+           <a href="menu.html" class="btn">Explore Menu</a>
+          </div>
+        </div>
+
+        <!-----------  Why Choose Us Section -------------->
+        <section class="why-sec wrapper">
+          <div class="why-heading">
+            <h5>Why Choose Us</h5>
+            <h2>What Makes Us <span class="highlight">Special</span></h2>
+          </div>
+
+          <div class="why-cards flex between gap2">
+            <div class="why-card">
+              <i class="fa-solid fa-burger"></i>
+              <h3>Fresh Ingredients</h3>
+              <p>
+                We use daily fresh vegetables, quality meat, and signature
+                sauces in every bite.
+              </p>
+            </div>
+
+            <div class="why-card">
+              <i class="fa-solid fa-motorcycle"></i>
+              <h3>Super Fast Delivery</h3>
+              <p>
+                Our riders deliver your order hot and fresh within 30 to 45
+                minutes.
+              </p>
+            </div>
+
+            <div class="why-card">
+              <i class="fa-solid fa-headset"></i>
+              <h3>Easy Order on Call</h3>
+              <p>
+                Simply pick your favorite items and place your order directly
+                with one quick call.
+              </p>
+            </div>
+          </div>
+        </section>
+        <!----4 Reveiws sec -->
+        <section>
+          <div class="rev-sec wrapper flex gap3">
+            <div class="rev-img-cont">
+              <img src="images/customer-review.jpg" alt="customer image" />
+            </div>
+            <!-- content part -->
+            <div class="rev-content">
+              <h5>Cutomer Reveiws</h5>
+              <h2>What our Cutomer say ?</h2>
+              <!-- profile was here previous -->
+              <div class="review-container">
+                <!--wrap in a container-->
+                <div class="swiper mySwiper">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                      <!--slide -1-->
+                      <div class="profile flex gap2">
+                        <div class="prof-img">
+                          <img src="images/profile1.jpeg" alt="customer image" />
+                        </div>
+                        <div class="name-star">
+                          <h3>Mr.Zaib Ahmad</h3>
+                          <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                          </div>
+                        </div>
+                      </div>
+                      <p class="para">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Quas voluptates esse totam corporis praesentium! Ipsa,
+                        tempore quasi expedita.
+                      </p>
+                    </div>
+                    <!-- slide-2 -->
+                    <div class="swiper-slide">
+                      <div class="profile flex gap2">
+                        <div class="prof-img">
+                          <img src="images/profile2.jpeg" alt="customer image" />
+                        </div>
+                        <div class="name-star">
+                          <h3>zmk sudh</h3>
+                          <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                          </div>
+                        </div>
+                      </div>
+                      <p class="para">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Quas voluptates esse totam corporis praesentium! Ipsa,
+                        tempore quasi expedita.
+                      </p>
+                    </div>
+                    <!-- slide-3 -->
+                    <div class="swiper-slide">
+                      <div class="profile flex gap2">
+                        <div class="prof-img">
+                          <img src="images/profile3.jpeg" alt="" />
+                        </div>
+                        <div class="name-star">
+                          <h3>aneez wish</h3>
+                          <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                          </div>
+                        </div>
+                      </div>
+                      <p class="para">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Quas voluptates esse totam corporis praesentium! Ipsa,
+                        tempore quasi expedita.
+                      </p>
+                    </div>
+                  </div>
+                  <!--swiper wrapper-->
+                  <div class="arrow flex between">
+                    <a href=""><i class="fa-solid fa-angle-left"></i></a>
+                    <a href=""><i class="fa-solid fa-angle-right"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+</main>
+      <!-- Footer -->
+      <footer>
+      <div class="footer-container">
+        <div class="footer-wrapper wrapper flex center">
+          <div class="part1">
+            <!--brand-part-->
+            <h4 class="logo">
+              <a href="index.html" class="logo">Crispy Bite</a>
+            </h4>
+
+            <p>
+              We will deliver your favourite Food with fast delivery We will
+              deliver your favourite Food with fast delivery ast delivery We
+              will deliver your favourite Food with fast delivery
+            </p>
+            <div class="footer-icons flex gap1">
+              <a href="https://www.facebook.com/" class="social-icon">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="https://x.com/" class="social-icon">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+              <a href="https://instagram.com/" class="social-icon">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+
+          <!--elem part-2-->
+          <div class="part">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="index.html" class="foot-link">Home</a></li>
+              <li><a href="menu.html" class="foot-link">Our Mneu</a></li>
+              <li><a href="about.html" class="foot-link">About Us</a></li>
+              <li><a href="contact.html" class="foot-link">Contact us</a></li>
+            </ul>
+          </div>
+          <!--elem part 3--->
+          <div class="part">
+            <h4 class="link2">Support</h4>
+            <ul>
+              <li><a href="call-us.html" class="foot-link">Call Us</a></li>
+              <li><a href="contact.html" class="foot-link">Contact Us</a></li>
+              <li>
+                <a href="index.html#newsletter" class="foot-link">Subscribe</a>
+              </li>
+              <li>
+                <a href="terms-conditions.html" class="foot-link"
+                  >Terms & conditions
+                </a>
+              </li>
+            </ul>
+          </div>
+          <!--elem part-4-->
+          <div class="part part4">
+            <h4 class="link3">Stay Connected</h4>
+            <ul>
+              <li class="foot-link contact-link">
+                <i class="fa-solid fa-phone"></i>+6110234576
+              </li>
+              <li class="foot-link contact-link">
+                <i class="fa-solid fa-envelope"></i>azfoods@gmail.com
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu</title>
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!----------- Header -------------->
+    <header class="header">
+      <nav class="navbar flex between wrapper">
+        <a href="/index.html" class="logo">Crispy Bite</a>
+        <!-- Dekstop-menu -->
+        <ul class="navlist flex gap3">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="/menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+
+        <div class="dekstop-action flex gap1">
+          <a href="call-us.html" class="call-btn btn">
+            Order Now
+            <i class="fa-solid fa-phone"></i>
+          </a>
+          <a href="#" class="hambg">
+            <i class="fa-solid fa-bars"></i>
+          </a>
+        </div>
+        <!-- Mobile-menu -->
+        <ul class="mobile-menu hidden">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+
+          <li>
+            <a href="call-us.html" class="mobile-call-btn btn">
+              Order Now
+              <i class="fa-solid fa-phone"></i>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <!-- menu-banner -->
+      <div class="menu-banner flex center">
+        <div class="banner-content">
+          <h2>Our Menu</h2>
+          <p>We deliver best quality and delicious menu</p>
+        </div>
+        <div class="banner-img-container">
+          <img src="images/menu-banner.png" alt="menu banner iamge" />
+        </div>
+      </div>
+
+      <!-- menu-content sec -->
+      <section>
+        <div class="menu-sec wrapper">
+          <!-- card-containet -->
+          <div class="card-container" id="menu-card-container"></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-container">
+        <div class="footer-wrapper wrapper flex center">
+          <div class="part1">
+            <!--brand-part-->
+            <h4 class="logo">
+              <a href="index.html" class="logo">Crispy Bite</a>
+            </h4>
+            <p>
+              We will deliver your favourite Food with fast delivery We will
+              deliver your favourite Food with fast delivery ast delivery We
+              will deliver your favourite Food with fast delivery
+            </p>
+            <div class="footer-icons flex gap1">
+              <a href="https://www.facebook.com/" class="social-icon">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="https://x.com/" class="social-icon">
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
+              <a href="https://instagram.com/" class="social-icon">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+
+          <!--elem part-2-->
+          <div class="part">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="index.html" class="foot-link">Home</a></li>
+              <li><a href="menu.html" class="foot-link">Our Mneu</a></li>
+              <li><a href="about.html" class="foot-link">About Us</a></li>
+              <li><a href="contact.html" class="foot-link">Contact us</a></li>
+            </ul>
+          </div>
+
+          <!--elem part 3--->
+          <div class="part">
+            <h4 class="link2">Support</h4>
+            <ul>
+              <li><a href="call-us.html" class="foot-link">Call Us</a></li>
+              <li><a href="contact.html" class="foot-link">Contact Us</a></li>
+              <li>
+                <a href="index.html#newsletter" class="foot-link">Subscribe</a>
+              </li>
+              <li>
+                <a href="terms-conditions.html" class="foot-link"
+                  >Terms & conditions
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <!--elem part-4-->
+          <div class="part part4">
+            <h4 class="link3">Stay Connected</h4>
+            <ul>
+              <li class="foot-link contact-link">
+                <i class="fa-solid fa-phone"></i>+6110234576
+              </li>
+              <li class="foot-link contact-link">
+                <i class="fa-solid fa-envelope"></i>azfoods@gmail.com
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
