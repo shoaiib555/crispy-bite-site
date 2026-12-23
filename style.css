@@ -10,9 +10,7 @@
 /*root pseudu class)  */
 :root {
     --lead: #212121;
-    /* --main-color: #f4b90b; */
     --main-color: #ffc002;
-    /* --main-color: rgba(255, 166, 0, 0.933); */
     --back-color: #FFFDF7;
     --hint-yellow: #FCF1CC;
     --white: white;
@@ -70,11 +68,12 @@ li {
 
 .hidden {
     display: none !important;
-    /* display: none; */
+
 }
 
 h1 {
     font-size: clamp(2rem, 5vw, 4rem);
+    color: var(--lead);
 }
 
 h4 {
@@ -175,20 +174,21 @@ img {
     min-height: 14vh;
     margin: auto;
     padding-inline: 2rem;
-    padding-top: 1.4rem;
-    padding-bottom: 1.1rem;
     position: relative;
 }
 
 .header {
     background-color: rgba(184, 158, 79, 0.939);
+    padding-top: 1rem;
+
 }
 
 .logo {
-    font-size: clamp(1.4rem, 3vw, 2.2rem);
-    font-weight: bold;
-    color: var(--main-color);
-    font-family: Verdana;
+    font-size: clamp(2rem, 3vw, 3.2rem);
+    font-weight: bolder;
+    color: rgb(82, 65, 12);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
 }
 
 .navlist a {
@@ -202,7 +202,7 @@ img {
 }
 
 .hambg {
-    font-size: 1.3rem;
+    font-size: clamp(1.1rem, 2vw, 1.3rem);
     display: none;
     color: var(--main-color);
 }
@@ -211,7 +211,7 @@ img {
     display: none;
 }
 
-/*========================1 Hero sec =========================*/
+/*======================== Hero sec =========================*/
 .hero-sec {
     min-height: calc(100vh - 14vh);
 }
@@ -388,7 +388,7 @@ img {
     box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.599);
 }
 
-/*========= Dine-In & Sitting Hall Section =========*/
+/*========= Dine-In  Section =========*/
 .dine-sec {
     text-align: center;
     margin-top: 10rem;
@@ -632,7 +632,7 @@ img {
 
 .part1 .logo {
     text-align: left;
-    font-size: clamp(1.3rem, 2vw, 1.8rem);
+    font-size: clamp(1.7rem, 2vw, 2rem);
 }
 
 .part1 p {
@@ -938,13 +938,13 @@ img {
 }
 
 .order-card h3 {
-    font-size: 1.3rem;
+    font-size: clamp(0.9rem, 2vw, 1.3rem);
     color: var(--lead);
     margin-bottom: 0.5rem;
 }
 
 .order-detail {
-    font-size: 1.15rem;
+    font-size: clamp(0.9rem, 2vw, 1.15rem);
     font-weight: 600;
     color: var(--lead);
     margin-bottom: 0.3rem;
@@ -1028,6 +1028,15 @@ img {
     .app-content h5,
     .news-text h5 {
         font-size: 1.2rem;
+    }
+
+    .card-sec {
+        padding-top: 0rem;
+        margin-top: 3rem;
+    }
+
+    .serv-sec {
+        padding-top: 4rem;
     }
 
     /*------ menu-sec ------*/
@@ -1187,12 +1196,7 @@ img {
         padding-inline: 1rem;
     }
 
-    .content p {
-        font-size: 1rem;
-        margin-block: 1.25rem;
-    }
-
-    .contact-sec {
+    s .contact-sec {
         padding: 2.5rem 1rem;
     }
 
