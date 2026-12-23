@@ -7,7 +7,7 @@
     font-family: "Poppins", sans-serif;
 }
 
-/*root pseudu class)  */
+/* root pseudu class)  */
 :root {
     --lead: #212121;
     --main-color: #ffc002;
@@ -148,7 +148,7 @@ img {
 .banner h5 {
     font-size: clamp(0.95rem, 2vw, 1.2rem);
     letter-spacing: .1rem;
-    color: var(--hint-yellow);
+    color: var(--main-color);
 }
 
 .menu-banner {
@@ -182,7 +182,7 @@ img {
 }
 
 .logo {
-    font-size: clamp(1.85rem, 3vw, 3rem);
+    font-size: clamp(1.4rem, 2.6vw, 2rem);
     font-weight: bold;
     color: rgb(82, 65, 12);
 
@@ -607,7 +607,7 @@ img {
 }
 
 .link2 {
-    margin-right: 6rem;
+    margin-right: 3rem;
 }
 
 .part4 {
@@ -630,7 +630,6 @@ img {
 
 .part1 .logo {
     text-align: left;
-    font-size: clamp(1.5rem, 2vw, 2.5rem);
 }
 
 .part1 p {
