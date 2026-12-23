@@ -179,21 +179,19 @@ img {
 
 .header {
     background-color: rgba(184, 158, 79, 0.939);
-    padding-top: 1rem;
-
 }
 
 .logo {
-    font-size: clamp(2rem, 3vw, 3.2rem);
-    font-weight: bolder;
+    font-size: clamp(1.5rem, 3vw, 3rem);
+    font-weight: bold;
     color: rgb(82, 65, 12);
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-
+    /* font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; */
 }
 
 .navlist a {
     font-size: clamp(0.85rem, 2vw, 1rem);
     font-weight: 500;
+    color: var(--lead);
     letter-spacing: 1px;
 }
 
@@ -632,7 +630,7 @@ img {
 
 .part1 .logo {
     text-align: left;
-    font-size: clamp(1.7rem, 2vw, 2rem);
+    font-size: clamp(1.7rem, 2vw, 2.5rem);
 }
 
 .part1 p {
@@ -1193,11 +1191,8 @@ img {
     }
 
     .navbar {
-        padding-inline: 1rem;
-    }
+        min-height: 12vh;
 
-    s .contact-sec {
-        padding: 2.5rem 1rem;
     }
 
     .contact-form-box {
